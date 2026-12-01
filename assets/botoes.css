@@ -1,0 +1,59 @@
+.links-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botoes{
+    list-style: none;
+    flex-direction: column;
+    display: flex;
+    gap: 16px;
+    width: 300px;
+    font-family: var(--fonte-secundaria);
+}
+
+.botao a{
+    display: block;
+    text-decoration: none;
+    padding: 16px;
+    border: 3px solid var(--roxo);
+    border-radius: 10px;
+    text-align: center;
+    color: var(--branco);
+    transition: 0.3s;
+}
+
+
+
+@media (hover: hover){
+.botao a:hover{
+   transform: translateY(-2px);
+   box-shadow: 0px 0px 15px var(--roxo);
+}
+}
+
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.botao {
+  animation: surgir 600ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .botao { animation: none; }
+}
+
+.botao:nth-child(1){
+    animation-delay: 80ms;
+}
+
+.botao:nth-child(2){
+    animation-delay: 160ms;
+}
+
+.botao:nth-child(3){
+    animation-delay: 240ms;
+}
+

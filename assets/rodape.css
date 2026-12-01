@@ -1,0 +1,12 @@
+.rodape{
+    margin-top: auto;
+    padding-bottom: 2em;
+
+}
+
+.texto-rodape{
+    font-family: var(--fonte-secundaria);
+    color: rgb(245 245 245 / .5);
+    font-size: 13px;
+    text-align: center;
+}

@@ -1,0 +1,28 @@
+.nome{
+    font-family: var(--fonte-principal);
+    font-size: 35px;
+    color: var(--roxo);
+    letter-spacing: 1px;
+}
+
+.cabecalho{
+    display: flex;
+    align-items: center;
+    padding: 1em;
+    flex-direction: column
+}
+
+.avatar{
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--roxo);
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.bio{
+    color: var(--branco);
+    font-family: var(--fonte-secundaria);
+    font-size: 17px;
+}

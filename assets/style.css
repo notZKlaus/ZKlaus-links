@@ -1,0 +1,33 @@
+@import url(../assets/reset.css);
+@import url(../assets/header.css);
+
+:root{
+--fonte-principal: "Syne", sans-serif;
+--branco: #f5f5f5;
+--roxo: #8B5CF6;
+--bg: #09090B;
+--fonte-secundaria: "Space Grotesk", sans-serif; 
+
+  html { background: var(--bg); }
+
+  /* Camada fixa atrás do conteúdo. Funciona também no iPhone,
+     onde background-attachment: fixed não funciona. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--bg) url("../img/background-1920x1080.webp") center / cover no-repeat;
+  }
+
+  /* Telas grandes e retina */
+  @media (min-width: 1921px), (min-width: 1280px) and (min-resolution: 1.5dppx) {
+    body::before { background-image: url("../img/background-2560x1440.webp"); }
+  }
+
+  /* Celular e telas em pé: versão vertical, com as manchas nas laterais */
+  @media (orientation: portrait) {
+    body::before { background-image: url("../img/background-mobile-1080x1920.webp"); }
+  }
+}
